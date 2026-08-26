@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: cc-checker-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        value: 7750683180:AAFTvLFYip0yPYSVeEDiBj2wB6Hy5-E2Yis
+      - key: API_URL
+        value: https://apiservice.shop/pu
+      - key: API_KEY
+        value: apis_7Nnwm68kypxX3z0mPMdlo7Q1
